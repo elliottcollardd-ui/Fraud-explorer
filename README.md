@@ -2,6 +2,12 @@
 
 A fraud-detection baseline on 284,807 card transactions, plus an interactive 3D view for inspecting the fraud the model misses.
 
+## Results at a glance
+
+- **PR-AUC 0.751**, tested on the most recent 30% of transactions. The data is split by time, so no future transactions are used in training.
+- At a 0.95 threshold, the model **catches 82% of fraud with 36% precision** (250 flags, 19 frauds missed).
+- **The fraud it misses is scattered among normal transactions** in the 3D view, so changing the threshold alone won't catch it.
+
 ![Fraud Explorer showing caught and missed fraud](screenshot.png)
 
 ## The problem
